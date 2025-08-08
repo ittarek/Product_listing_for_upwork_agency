@@ -6,7 +6,7 @@ const Login = () => {
   return (
     <>
       <Navbar />
-      <div className="container my-3 py-3">
+      <div className="container my-3 py-3 ">
         <h1 className="text-center">Login</h1>
         <hr />
         <div class="row my-4 h-100">
